@@ -16,13 +16,14 @@ const people = [
   }
 ];
 
-export function Team() {
+export function Team({ standalone = false, showPageLink = false }) {
+  const Heading = standalone ? "h1" : "h2";
   return (
     <section className="portfolio-team team-cashvariance" id="team" aria-labelledby="team-heading">
       <div className="portfolio-team-inner">
         <header className="portfolio-team-intro">
           <p className="portfolio-team-location">Austin, United States</p>
-          <h2 id="team-heading">Meet the CashVariance team</h2>
+          <Heading className="portfolio-team-heading" id="team-heading">Meet the CashVariance team</Heading>
           <p>We bring treasury operations and engineering together around one question. Can a reviewer tell what caused the cash difference?</p>
         </header>
         <ul className="portfolio-team-profiles" role="list">
@@ -41,6 +42,7 @@ export function Team() {
             </li>
           ))}
         </ul>
+        {showPageLink && <p className="portfolio-team-page-link"><a href="/team">View the Team page</a></p>}
         <p className="portfolio-team-note">Fictional team profiles with generated portraits.</p>
       </div>
     </section>

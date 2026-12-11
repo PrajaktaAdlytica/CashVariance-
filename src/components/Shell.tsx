@@ -270,7 +270,7 @@ const groups = [
       ["Request diagnostic", "/request-diagnostic"],
       ["Request guided demo", "/request-demo"],
       ["About CashVariance", "/about"],
-      ["Team", "/about/#team"],
+      ["Team", "/team/"],
       ["Contact", "/contact"],
     ],
   },
