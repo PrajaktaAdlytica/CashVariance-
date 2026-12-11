@@ -1,3 +1,4 @@
+import { Team } from "@/components/Team";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -61,7 +62,12 @@ export default async function Page({
   const product = products.find((p) => key === `products/${p.slug}`);
   if (product) return <ProductPage product={product} />;
   if (supportPages[key])
-    return <SupportingPage page={supportPages[key]} slug={key} />;
+    return (
+      <>
+        <SupportingPage page={supportPages[key]} slug={key} />
+        {key === "about" && <Team />}
+      </>
+    );
   if (key === "products") return <ProductsPage />;
   if (key === "request-diagnostic") return <Inquiry kind="diagnostic" />;
   if (key === "request-demo") return <Inquiry kind="demo" />;

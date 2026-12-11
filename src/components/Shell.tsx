@@ -270,6 +270,7 @@ const groups = [
       ["Request diagnostic", "/request-diagnostic"],
       ["Request guided demo", "/request-demo"],
       ["About CashVariance", "/about"],
+      ["Team", "/about/#team"],
       ["Contact", "/contact"],
     ],
   },
@@ -327,6 +328,9 @@ export function Footer() {
             </a>
           </div>
         </div>
+        <address className="footer-note">
+          600 Congress Ave, 78701 Austin, USA (correspondence)
+        </address>
         <p className="footer-note">
           Synthetic product examples. No live bank connection, payment
           initiation or bank/ERP writes.
